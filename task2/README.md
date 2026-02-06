@@ -3,6 +3,7 @@
 ```md
 # Lab 4.2 — Article Management (Refactoring)
 
+
 # Project Structure
 - `ArticleManager.jsx` — Мақалаларды басқару компоненті, барлық мақалаларды қосу, жою және көрсету.
 - `AddArticle.jsx` — Жаңа мақала қосу компоненті.
